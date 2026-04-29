@@ -143,8 +143,8 @@ export function DropdownMenu({
                     key={item.id}
                     type="button"
                     className={cn(styles.item, {
-                      [styles.itemSelected]: item.selected,
-                      [styles.itemDisabled]: item.disabled,
+                      [styles.itemSelected]: !!item.selected,
+                      [styles.itemDisabled]: !!item.disabled,
                       [styles.itemDanger]: item.variant === "danger",
                     })}
                     onClick={() => handleItemClick(item)}
