@@ -1,0 +1,5 @@
+.userInfo { display: flex; align-items: center; gap: var(--space-3); }
+.details { min-width: 0; }
+.name { margin: 0; font-size: var(--text-sm); font-weight: var(--font-semibold); color: white; }
+.email { margin: 0; font-size: var(--text-xs); color: rgba(255, 255, 255, 0.6); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.role { margin: 0; font-size: 11px; color: rgba(255, 255, 255, 0.5); }

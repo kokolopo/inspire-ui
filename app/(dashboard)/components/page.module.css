@@ -1,0 +1,350 @@
+/* ─── Components Page Styles ─── */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+/* ─── Page Header ─── */
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--neutral-200);
+}
+
+/* ─── Layout: TOC + Content ─── */
+
+.layout {
+  display: flex;
+  gap: var(--space-8);
+  align-items: flex-start;
+}
+
+/* ─── Table of Contents ─── */
+
+.toc {
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-8));
+  width: 180px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  background: white;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+}
+
+.tocTitle {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--neutral-400);
+  margin-bottom: var(--space-2);
+}
+
+.tocLink {
+  font-size: var(--text-sm);
+  color: var(--neutral-500);
+  text-decoration: none;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  line-height: var(--leading-relaxed);
+}
+
+.tocLink:hover {
+  color: var(--sage-600);
+  background: var(--sage-50);
+}
+
+@media (max-width: 1024px) {
+  .toc {
+    display: none;
+  }
+}
+
+/* ─── Content ─── */
+
+.content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+/* ─── Section ─── */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  scroll-margin-top: calc(var(--header-height) + var(--space-6));
+}
+
+.sectionHeader {
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--neutral-200);
+}
+
+.sectionHeader p {
+  margin-top: var(--space-1);
+}
+
+.sectionContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+/* ─── Sub-section ─── */
+
+.subSection {
+  background: white;
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.subTitle {
+  color: var(--neutral-500);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.showcase {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* ─── Icon Grid ─── */
+
+.iconGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.iconItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-2);
+  border-radius: var(--radius-lg);
+  background: var(--neutral-50);
+  transition: all var(--transition-base);
+  cursor: default;
+}
+
+.iconItem:hover {
+  background: var(--sage-50);
+  color: var(--sage-600);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.iconName {
+  font-size: 10px;
+  color: var(--neutral-500);
+  text-align: center;
+  word-break: break-all;
+}
+
+/* ─── Slider Row ─── */
+
+.sliderRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* ─── Stat Grid ─── */
+
+.statGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .statGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ─── Tab Group ─── */
+
+.tabGroup {
+  display: flex;
+  gap: var(--space-1);
+  background: var(--neutral-100);
+  border-radius: var(--radius-full);
+  padding: 3px;
+  width: fit-content;
+}
+
+.tabContent {
+  padding: var(--space-4);
+  background: var(--neutral-50);
+  border-radius: var(--radius-lg);
+}
+
+/* ─── Menu List ─── */
+
+.menuList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  width: 100%;
+  max-width: 320px;
+}
+
+/* ─── Form Grid ─── */
+
+.formGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* ─── Accordion Demo ─── */
+
+.accordionDemo {
+  width: 100%;
+  max-width: 520px;
+}
+
+.accordionContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* Radio Grid (matches reference image layout) */
+.radioGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2) var(--space-6);
+}
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--neutral-700);
+  cursor: pointer;
+}
+
+.radio {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--lavender-300);
+  background: transparent;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+}
+
+.radioActive {
+  border-color: var(--lavender-400);
+  background: var(--lavender-400);
+  box-shadow: inset 0 0 0 3px white;
+}
+
+/* Volume & Toggle rows */
+.volumeRow {
+  max-width: 280px;
+}
+
+.toggleRow {
+  display: flex;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+
+/* ─── Toggle Showcase (ref image) ─── */
+
+.toggleShowcase {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+  max-width: 480px;
+}
+
+.toggleCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  background: var(--neutral-50);
+  border-radius: var(--radius-xl);
+  border-left: 3px solid var(--sage-400);
+}
+
+.toggleCardInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.toggleCategory {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--neutral-400);
+}
+
+/* States section */
+.toggleStates {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+  max-width: 320px;
+}
+
+.toggleStateRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.toggleStateLabel {
+  min-width: 100px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--neutral-500);
+}
+
+/* ─── Dropdown Demo ─── */
+
+.dropdownDemo {
+  min-height: 420px;
+}
+
+.dropdownVariants {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-4);
+  min-height: 180px;
+}

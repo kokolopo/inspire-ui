@@ -1,0 +1,100 @@
+/* ═══════════════════════════════════════════════
+   Slider – 3D Track & Thumb
+   ═══════════════════════════════════════════════ */
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.label {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--neutral-700);
+}
+
+.sliderContainer {
+  position: relative;
+  padding: var(--space-1) 0;
+}
+
+.slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: var(--radius-full);
+  outline: none;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  background: var(--neutral-200);
+  box-shadow:
+    inset 1px 2px 4px rgba(0, 0, 0, 0.1),
+    inset -1px -1px 3px rgba(255, 255, 255, 0.7);
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ffffff 0%, #eae7e0 100%);
+  border: 2px solid var(--sage-400);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.15),
+    0 1px 3px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  border-color: var(--sage-500);
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.2),
+    0 2px 4px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.slider::-webkit-slider-thumb:active {
+  transform: scale(1.1);
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.15),
+    inset 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ffffff 0%, #eae7e0 100%);
+  border: 2px solid var(--sage-400);
+  cursor: pointer;
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.15),
+    0 1px 3px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Track styling for webkit */
+.slider::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: var(--radius-full);
+}
+
+.slider::-moz-range-track {
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--neutral-200);
+  box-shadow:
+    inset 1px 2px 4px rgba(0, 0, 0, 0.1),
+    inset -1px -1px 3px rgba(255, 255, 255, 0.7);
+}

@@ -1,0 +1,126 @@
+/* ═══════════════════════════════════════════════
+   Input – 3D Neumorphic Inset Field
+   ═══════════════════════════════════════════════ */
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.label {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--neutral-700);
+}
+
+.inputContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(180deg, var(--neutral-100) 0%, var(--neutral-50) 100%);
+  border: 1.5px solid var(--neutral-200);
+  border-radius: var(--radius-xl);
+  transition: all var(--transition-base);
+  box-shadow:
+    inset 2px 2px 5px rgba(0, 0, 0, 0.06),
+    inset -2px -2px 5px rgba(255, 255, 255, 0.7),
+    0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.inputContainer:focus-within {
+  border-color: var(--sage-400);
+  background: linear-gradient(180deg, #ffffff 0%, var(--neutral-50) 100%);
+  box-shadow:
+    inset 2px 2px 5px rgba(0, 0, 0, 0.04),
+    inset -2px -2px 5px rgba(255, 255, 255, 0.8),
+    0 0 0 3px rgba(139, 162, 155, 0.15);
+}
+
+.hasError {
+  border-color: var(--error) !important;
+}
+
+.hasError:focus-within {
+  box-shadow:
+    inset 2px 2px 5px rgba(0, 0, 0, 0.04),
+    inset -2px -2px 5px rgba(255, 255, 255, 0.8),
+    0 0 0 3px rgba(224, 83, 83, 0.15) !important;
+}
+
+/* ─── Sizes ─── */
+
+.sm .input {
+  height: 34px;
+  font-size: var(--text-sm);
+  padding: 0 var(--space-3);
+}
+
+.md .input {
+  height: 40px;
+  font-size: var(--text-sm);
+  padding: 0 var(--space-4);
+}
+
+.lg .input {
+  height: 48px;
+  font-size: var(--text-base);
+  padding: 0 var(--space-5);
+}
+
+/* ─── Input ─── */
+
+.input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: var(--font-sans);
+  color: var(--neutral-800);
+}
+
+.input::placeholder {
+  color: var(--neutral-400);
+}
+
+/* ─── Icons ─── */
+
+.leftIcon,
+.rightIcon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--neutral-400);
+  flex-shrink: 0;
+}
+
+.leftIcon {
+  padding-left: var(--space-3);
+}
+
+.rightIcon {
+  padding-right: var(--space-3);
+}
+
+.hasLeftIcon .input {
+  padding-left: var(--space-2);
+}
+
+.hasRightIcon .input {
+  padding-right: var(--space-2);
+}
+
+/* ─── Messages ─── */
+
+.error {
+  font-size: var(--text-xs);
+  color: var(--error);
+  margin: 0;
+  padding-left: var(--space-1);
+}
+
+.hint {
+  font-size: var(--text-xs);
+  color: var(--neutral-400);
+  margin: 0;
+  padding-left: var(--space-1);
+}

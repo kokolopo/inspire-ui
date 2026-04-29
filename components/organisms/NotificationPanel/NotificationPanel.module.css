@@ -1,0 +1,4 @@
+.panel { background: white; border-radius: var(--radius-2xl); box-shadow: var(--shadow-lg); overflow: hidden; width: 360px; }
+.header { display: flex; justify-content: space-between; align-items: center; padding: var(--space-4) var(--space-5); border-bottom: 1px solid var(--neutral-100); }
+.count { font-size: var(--text-xs); color: var(--sage-600); font-weight: var(--font-semibold); }
+.list { max-height: 400px; overflow-y: auto; padding: var(--space-2); }

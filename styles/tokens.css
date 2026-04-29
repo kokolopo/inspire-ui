@@ -1,0 +1,194 @@
+/* ============================================
+   INSPIRE UI — Design Tokens
+   Theme: Soft Neumorphic (Sage + Lavender + Cream)
+   ============================================ */
+
+:root {
+  /* ─── Sage Green Palette ─── */
+  --sage-50: #f0f4f1;
+  --sage-100: #dce5de;
+  --sage-200: #c4d4c8;
+  --sage-300: #a8bfad;
+  --sage-400: #8ba29b;
+  --sage-500: #7a9485;
+  --sage-600: #6b8f7e;
+  --sage-700: #5a7a6b;
+  --sage-800: #4a6558;
+  --sage-900: #3b5147;
+
+  /* ─── Lavender Palette ─── */
+  --lavender-50: #f3f0f7;
+  --lavender-100: #e3ddef;
+  --lavender-200: #d1c8e3;
+  --lavender-300: #bfb0d6;
+  --lavender-400: #a894ba;
+  --lavender-500: #9580a8;
+  --lavender-600: #7e6b94;
+  --lavender-700: #6a597d;
+  --lavender-800: #564866;
+  --lavender-900: #433850;
+
+  /* ─── Cream / Warm Neutral Palette ─── */
+  --cream-50: #faf8f5;
+  --cream-100: #f5f0ea;
+  --cream-200: #ede5da;
+  --cream-300: #e2d7c8;
+  --cream-400: #d4c4ae;
+  --cream-500: #c5b199;
+  --cream-600: #b09a7e;
+  --cream-700: #968068;
+  --cream-800: #7a6854;
+  --cream-900: #5f5143;
+
+  /* ─── Neutral Palette ─── */
+  --neutral-50: #f7f5f2;
+  --neutral-100: #edeae5;
+  --neutral-200: #ddd9d2;
+  --neutral-300: #c8c3ba;
+  --neutral-400: #aea89e;
+  --neutral-500: #8f887d;
+  --neutral-600: #736d63;
+  --neutral-700: #5a554d;
+  --neutral-800: #413d37;
+  --neutral-900: #2a2723;
+
+  /* ─── Semantic Colors ─── */
+  --success: #0ea346;
+  --success-light: #e6f7ed;
+  --warning: #e8a317;
+  --warning-light: #fef7e6;
+  --error: #e05353;
+  --error-light: #fdeaea;
+  --info: #4a90d9;
+  --info-light: #e8f0fb;
+
+  /* ─── Functional Tokens ─── */
+  --color-bg-page: var(--neutral-50);
+  --color-bg-card: #ffffff;
+  --color-bg-card-elevated: #ffffff;
+  --color-bg-sidebar: var(--sage-500);
+  --color-bg-input: var(--neutral-100);
+  --color-bg-hover: var(--neutral-100);
+
+  --color-text-primary: var(--neutral-800);
+  --color-text-secondary: var(--neutral-500);
+  --color-text-muted: var(--neutral-400);
+  --color-text-inverse: #ffffff;
+  --color-text-link: var(--sage-600);
+
+  --color-border: var(--neutral-200);
+  --color-border-focus: var(--sage-400);
+  --color-border-error: var(--error);
+
+  --color-accent-primary: var(--sage-500);
+  --color-accent-secondary: var(--lavender-400);
+  --color-accent-tertiary: var(--cream-400);
+
+  /* ─── Typography ─── */
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+  --text-4xl: 2.25rem;    /* 36px */
+
+  --font-light: 300;
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+
+  /* ─── Spacing ─── */
+  --space-0: 0;
+  --space-1: 0.25rem;     /* 4px */
+  --space-2: 0.5rem;      /* 8px */
+  --space-3: 0.75rem;     /* 12px */
+  --space-4: 1rem;        /* 16px */
+  --space-5: 1.25rem;     /* 20px */
+  --space-6: 1.5rem;      /* 24px */
+  --space-8: 2rem;        /* 32px */
+  --space-10: 2.5rem;     /* 40px */
+  --space-12: 3rem;       /* 48px */
+  --space-16: 4rem;       /* 64px */
+  --space-20: 5rem;       /* 80px */
+
+  /* ─── Border Radius ─── */
+  --radius-sm: 0.375rem;  /* 6px */
+  --radius-md: 0.5rem;    /* 8px */
+  --radius-lg: 0.75rem;   /* 12px */
+  --radius-xl: 1rem;      /* 16px */
+  --radius-2xl: 1.25rem;  /* 20px */
+  --radius-3xl: 1.5rem;   /* 24px */
+  --radius-full: 9999px;
+
+  /* ─── Shadows (3D Neumorphic) ─── */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 50px rgba(0, 0, 0, 0.12), 0 8px 16px rgba(0, 0, 0, 0.06);
+
+  /* Neumorphic raised: light comes from top-left */
+  --shadow-neu-raised:
+    6px 6px 14px rgba(0, 0, 0, 0.08),
+    -6px -6px 14px rgba(255, 255, 255, 0.9),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+
+  /* Neumorphic inset (pressed/sunken) */
+  --shadow-neu-inset:
+    inset 3px 3px 6px rgba(0, 0, 0, 0.08),
+    inset -3px -3px 6px rgba(255, 255, 255, 0.75);
+
+  /* 3D Button raised */
+  --shadow-3d-btn:
+    0 4px 8px rgba(0, 0, 0, 0.12),
+    0 2px 4px rgba(0, 0, 0, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+
+  /* 3D Button pressed */
+  --shadow-3d-btn-pressed:
+    0 1px 2px rgba(0, 0, 0, 0.1),
+    inset 0 2px 4px rgba(0, 0, 0, 0.12),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1);
+
+  /* 3D Card (floating) */
+  --shadow-card:
+    0 2px 6px rgba(0, 0, 0, 0.04),
+    0 8px 24px rgba(0, 0, 0, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+
+  /* 3D Card hover (elevated) */
+  --shadow-card-hover:
+    0 4px 12px rgba(0, 0, 0, 0.06),
+    0 16px 40px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+
+  /* ─── Transitions ─── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+  --transition-spring: 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ─── Z-Index Scale ─── */
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  /* ─── Layout ─── */
+  --sidebar-width: 280px;
+  --sidebar-collapsed-width: 80px;
+  --header-height: 72px;
+  --content-max-width: 1440px;
+}

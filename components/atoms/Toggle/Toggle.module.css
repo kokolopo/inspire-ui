@@ -1,0 +1,198 @@
+/* ═══════════════════════════════════════════════
+   Toggle Switch Component
+   Design: Neumorphic ON/OFF with inner text
+   ═══════════════════════════════════════════════ */
+
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  cursor: pointer;
+}
+
+.wrapper.disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ─── Track ─── */
+
+.toggle {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--neutral-700);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  padding: 0;
+  transition: background var(--transition-base),
+              box-shadow var(--transition-base);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.15),
+    0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.toggle:hover:not(:disabled) {
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.12),
+    0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.toggle:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Checked (ON) state */
+.toggle.checked {
+  background: var(--sage-500);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.1),
+    0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.toggle.checked:hover:not(:disabled) {
+  background: var(--sage-400);
+}
+
+/* ─── ON/OFF Text ─── */
+
+.statusText {
+  position: absolute;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+  user-select: none;
+  pointer-events: none;
+  transition: left var(--transition-spring),
+              right var(--transition-spring);
+}
+
+/* OFF text — positioned right when unchecked */
+.toggle:not(.checked) .statusText {
+  right: auto;
+}
+
+/* ON text — positioned left when checked */
+.toggle.checked .statusText {
+  left: auto;
+}
+
+/* ─── Thumb ─── */
+
+.thumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  background: linear-gradient(180deg, #ffffff 0%, #f0ede8 100%);
+  border-radius: 50%;
+  transition: transform var(--transition-spring),
+              box-shadow var(--transition-base);
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.15),
+    0 1px 2px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.toggle:hover:not(:disabled) .thumb {
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.2),
+    0 1px 3px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* ─── Size: Small ─── */
+
+.sm {
+  width: 48px;
+  height: 26px;
+}
+
+.sm .thumb {
+  width: 20px;
+  height: 20px;
+}
+
+.sm.checked .thumb {
+  transform: translateX(22px);
+}
+
+.sm .statusText {
+  font-size: 8px;
+}
+
+.sm:not(.checked) .statusText {
+  left: 24px;
+}
+
+.sm.checked .statusText {
+  left: 8px;
+}
+
+/* ─── Size: Medium (default) ─── */
+
+.md {
+  width: 58px;
+  height: 30px;
+}
+
+.md .thumb {
+  width: 24px;
+  height: 24px;
+}
+
+.md.checked .thumb {
+  transform: translateX(28px);
+}
+
+.md .statusText {
+  font-size: 9px;
+}
+
+.md:not(.checked) .statusText {
+  left: 28px;
+}
+
+.md.checked .statusText {
+  left: 9px;
+}
+
+/* ─── Size: Large ─── */
+
+.lg {
+  width: 68px;
+  height: 34px;
+}
+
+.lg .thumb {
+  width: 28px;
+  height: 28px;
+}
+
+.lg.checked .thumb {
+  transform: translateX(34px);
+}
+
+.lg .statusText {
+  font-size: 10px;
+}
+
+.lg:not(.checked) .statusText {
+  left: 34px;
+}
+
+.lg.checked .statusText {
+  left: 10px;
+}
+
+/* ─── Label ─── */
+
+.label {
+  font-size: var(--text-sm);
+  color: var(--neutral-700);
+  user-select: none;
+  font-weight: var(--font-medium);
+}

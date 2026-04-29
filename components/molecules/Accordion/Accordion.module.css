@@ -1,0 +1,161 @@
+/* ═══════════════════════════════════════════════
+   Accordion Component
+   Design: Soft Neumorphic – Sage Green Headers
+   ═══════════════════════════════════════════════ */
+
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* ─── Item Container ─── */
+
+.item {
+  background: linear-gradient(145deg, var(--cream-50) 0%, #f0ede8 100%);
+  border-radius: var(--radius-2xl);
+  box-shadow:
+    4px 4px 12px rgba(0, 0, 0, 0.06),
+    -4px -4px 12px rgba(255, 255, 255, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  overflow: hidden;
+  transition: box-shadow var(--transition-base), transform var(--transition-base);
+}
+
+.item:hover {
+  box-shadow:
+    6px 6px 18px rgba(0, 0, 0, 0.08),
+    -6px -6px 18px rgba(255, 255, 255, 0.9),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  transform: translateY(-1px);
+}
+
+.itemOpen {
+  box-shadow:
+    8px 8px 24px rgba(0, 0, 0, 0.1),
+    -4px -4px 12px rgba(255, 255, 255, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+/* ─── Header ─── */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--space-4) var(--space-5);
+  margin: var(--space-2);
+  margin-bottom: 0;
+  width: calc(100% - var(--space-4));
+  background: linear-gradient(180deg, var(--sage-400) 0%, var(--sage-600) 100%);
+  border: none;
+  border-radius: var(--radius-xl);
+  color: white;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  font-family: var(--font-sans);
+  box-shadow:
+    0 3px 8px rgba(90, 122, 107, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.12);
+}
+
+.header:hover {
+  background: linear-gradient(180deg, var(--sage-400) 0%, var(--sage-500) 100%);
+  box-shadow:
+    0 5px 14px rgba(90, 122, 107, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.header:active {
+  transform: scale(0.995);
+  box-shadow:
+    0 1px 3px rgba(90, 122, 107, 0.2),
+    inset 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.headerIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius-lg);
+  flex-shrink: 0;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.headerTitle {
+  font-size: var(--text-sm);
+  font-weight: var(--font-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ─── Chevron ─── */
+
+.chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.12);
+  transition: transform var(--transition-base), background var(--transition-base);
+  flex-shrink: 0;
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.1),
+    0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ─── Content Panel ─── */
+
+.panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 0.25s ease;
+  opacity: 0;
+}
+
+.panelOpen {
+  max-height: 600px;
+  opacity: 1;
+  transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 0.3s ease 0.05s;
+}
+
+.panelInner {
+  padding: var(--space-5) var(--space-6);
+}
+
+/* ─── Subtitle ─── */
+
+.subtitle {
+  margin: 0;
+  padding: 0 var(--space-6) var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--neutral-400);
+  font-style: italic;
+  border-top: 1px solid var(--neutral-200);
+  padding-top: var(--space-3);
+  margin: 0 var(--space-4) var(--space-3);
+}
